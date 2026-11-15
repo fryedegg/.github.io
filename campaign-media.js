@@ -1413,6 +1413,17 @@ window.CAMPAIGN_MEDIA = {
       "setting": "Port Vesper · Chromehymn"
     },
     {
+      "id": "s16",
+      "title": "Session 16 · Leather, Latex & Legion",
+      "kind": "recap",
+      "session": 16,
+      "date": "October 11, 2026",
+      "src": "media/ghost/s16.mp3",
+      "original": "session-16-leather-latex-legion-revised-2026-11-07.mp3",
+      "location": "straleon",
+      "setting": "Nocturne 13 · Chromehymn"
+    },
+    {
       "id": "aelyn",
       "title": "Aelyn, Aelyn, I need you…",
       "kind": "rant",

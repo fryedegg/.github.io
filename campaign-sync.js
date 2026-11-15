@@ -45,8 +45,21 @@
     }catch(error){if(started===generation&&error.status===409&&error.document){documents[key]=error.document;emit({type:'conflict',keys:[key],error:error.message});}throw error;}
     finally{pending.delete(key);updateAccess();}
   }
+  /* The shared party password is not case-sensitive for players: "yarrow", "Yarrow" and "YARROW" all work.
+     The service compares exact text, so try the capitalized form first, then exactly what was typed.
+     At most two attempts per sign-in keeps players clear of the service's login rate limit. */
+  function partyPasswords(typed){
+    const trimmed=String(typed||'').trim(),lower=trimmed.toLowerCase();
+    return [...new Set([lower.charAt(0).toUpperCase()+lower.slice(1),trimmed])].filter(Boolean);
+  }
   async function login(password,requestedRole,displayName){
-    const result=await request('/api/auth/login',{method:'POST',body:JSON.stringify({password,role:requestedRole,name:displayName})});
+    const candidates=requestedRole==='dm'?[password]:partyPasswords(password);
+    let result,failure;
+    for(const candidate of candidates){
+      try{result=await request('/api/auth/login',{method:'POST',body:JSON.stringify({password:candidate,role:requestedRole,name:displayName})});break;}
+      catch(error){failure=error;if(error.status!==401)throw error;}
+    }
+    if(!result)throw failure||new Error('That password did not match.');
     generation++;recapTicket=null;session=result;persist();role=result.role;name=result.name;documents={};
     if(refreshing)await refreshing;await refresh();emit({type:'auth',role});return result;
   }
@@ -62,7 +75,7 @@
   function updateAccess(){const button=document.getElementById('accessButton');if(button){button.textContent=role==='dm'?'DM access':role==='party'?'Party access':'Party sign-in';button.dataset.role=role;}const status=document.getElementById('sharedStatus');if(status){status.textContent=pending.size?'Saving…':loading&&!online?'Connecting…':online?'Shared archive online':'Shared archive unavailable';status.dataset.online=String(online);}}
   function passwordField(id,autocomplete='current-password'){
     if(!/^[A-Za-z][A-Za-z0-9_-]*$/.test(id))throw new Error('Invalid password field.');
-    return `<div class="password-field"><input id="${id}" type="password" required maxlength="256" autocomplete="${autocomplete==='off'?'off':'current-password'}"><button class="password-toggle" type="button" data-password-toggle="${id}" aria-controls="${id}" aria-label="Show password" aria-pressed="false"><svg class="password-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="password-eye-slash" d="M3 3 21 21"/></svg></button></div>`;
+    return `<div class="password-field"><input id="${id}" type="password" required maxlength="256" autocomplete="${autocomplete==='off'?'off':'current-password'}" autocapitalize="none" autocorrect="off" spellcheck="false"><button class="password-toggle" type="button" data-password-toggle="${id}" aria-controls="${id}" aria-label="Show password" aria-pressed="false"><svg class="password-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="password-eye-slash" d="M3 3 21 21"/></svg></button></div>`;
   }
   function hidePassword(id,clear=false){const input=document.getElementById(id),button=document.querySelector('[data-password-toggle="'+id+'"]');if(input){input.type='password';if(clear)input.value='';}if(button){button.setAttribute('aria-pressed','false');button.setAttribute('aria-label','Show password');}}
   function signIn(requestedRole='party'){
