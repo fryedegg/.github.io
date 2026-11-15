@@ -1218,6 +1218,26 @@ window.CAMPAIGN_DATA = {
         "Lor fell unconscious and suffered two failed death saves. Asra defeated Melthrax; 5p0r3 healed Lor.",
         "Melthrax’s parting message: “My death is meaningless, for we are legion.” Johnny’s final fate is not recorded."
       ]
+    },
+    {
+      "num": "S17",
+      "crew": "c2",
+      "title": "Meet the Codex Crew",
+      "where": {
+        "id": "straleon",
+        "label": "Nocturne 13 · Chromehymn"
+      },
+      "summary": "After Melthrax fell, <strong>Johnny Silver Hog</strong> declared the party’s debt settled and took them down to his private quarters beneath <strong>Nocturne 13</strong>. His scan showed the Hollowed One’s mark rotting the roots of Lor’s memories. The party entered a Weave drift inside Lor’s mind and restored all five roots. Johnny’s radiant tattoo then covered the mark and severed its connection, and he unmasked as <strong>Fival</strong>.",
+      "moments": [
+        "Johnny forgave the dead breach crew and the magebane the party kept, said he now owed them, and swore he would never go back to “that place.”",
+        "The scan showed Lor’s mind as a glowing tree with five roots, four old and one new. The old roots were rotting. A radiant jolt to the newest root briefly made Lor forget Rook.",
+        "The treatment combined two truffles’ worth of magebane, Johnny’s radiant nanites, and Neurotropic Uplink Tropoplasm that the party supplied.",
+        "Lor let everyone into the drift except Ghost. The others could only observe; the details that did not belong were the infection.",
+        "The five anomalies: Yarrow Salt’s glove became a shadow spider webbing the names of Lor’s new family. Latex pants on Grim’s statue were Daddy Demarko, whom Asra beat in a dance-off. A shadow carp hid among Keira’s prize fish on Akora. Cro’s monocle became a shadow Tosian Crawler. Ellie’s septum ring became a shadow bull.",
+        "All five roots were restored, with 5p0r3 patching everyone up between memories. Lor chose one of three radiant tattoo designs; which one is not recorded here.",
+        "Johnny gave the party official Corno Spezzato codpieces, which identify them as members to any Spezzato.",
+        "Fival came through the Maw when the Shattering scattered his world: a moment here, about ten years for him. His bounty is 50,000 credits per head for the remaining members of Suspiciously Viscous, or 100,000 per head for the complete set. Lead: Papa Emeritus’s island resort on Aurelia. Fival arranged transport back to the ship at Port Vesper."
+      ]
     }
   ],
   "C1_LOG": [
@@ -1242,6 +1262,19 @@ window.CAMPAIGN_DATA = {
   ],
   "HOOKS": [
     {
+      "title": "Fival’s Bounty: Suspiciously Viscous",
+      "crew": "c2",
+      "urgency": "normal",
+      "kind": "mission",
+      "giver": "Fival (Johnny Silver Hog)",
+      "status": "open",
+      "location": {
+        "id": "aurelia",
+        "label": "Aurelia · island resort"
+      },
+      "desc": "Fival offered <strong>50,000 credits per head</strong> for the remaining members of Suspiciously Viscous, or <strong>100,000 per head</strong> if the party delivers the complete set. First lead: <strong>Papa Emeritus</strong> runs an island pleasure resort on Aurelia in the Inner Rim. The party agreed to look into it."
+    },
+    {
       "crew": "c2",
       "urgency": "normal",
       "kind": "mission",
@@ -1251,7 +1284,8 @@ window.CAMPAIGN_DATA = {
         "id": "edgewatch-9",
         "label": "Edgewatch 9"
       },
-      "desc": "The mark on Lor's neck is the Hollowed One's tether — it constantly broadcasts her location, and in S12 it made direct mental contact through it. <strong>Magebane</strong> is the only known counter. <strong>Three magebane potions brewed</strong> on Gray Haven; Lor is <strong>1 of 4 research sessions</strong> toward mapping a magebane effect onto a coda crystal. Drindle's lead: <strong>technomancers in Chromehymn on Straleon</strong> may be able to apply it."
+      "desc": "The mark on Lor's neck is the Hollowed One's tether — it constantly broadcasts her location, and in S12 it made direct mental contact through it. <strong>Magebane</strong> is the only known counter. <strong>Three magebane potions brewed</strong> on Gray Haven; Lor is <strong>1 of 4 research sessions</strong> toward mapping a magebane effect onto a coda crystal. Drindle's lead: <strong>technomancers in Chromehymn on Straleon</strong> may be able to apply it. <strong>Session 17:</strong> Johnny Silver Hog cleansed the rot from Lor’s memories through a Weave drift, then covered the mark with a radiant tattoo that severed its connection.",
+      "status": "resolved"
     },
     {
       "crew": "c2",
@@ -1281,7 +1315,8 @@ window.CAMPAIGN_DATA = {
       "title": "The Hog Father Will Answer",
       "giver": null,
       "location": null,
-      "desc": "Corno Spezzato demanded 80% of the crew's take. <strong>Lor chose violence</strong> — and two boarding crews are dead. The syndicate controls this sector, and its response is <strong>pending.</strong>"
+      "desc": "Corno Spezzato demanded 80% of the crew's take. <strong>Lor chose violence</strong> — and two boarding crews are dead. The syndicate controls this sector, and its response is <strong>pending.</strong> <strong>Session 17:</strong> after Melthrax, Johnny declared the debt settled, forgave the dead breach crew, and said he now owes the party. He gave them Corno Spezzato codpieces that mark them as members.",
+      "status": "resolved"
     },
     {
       "crew": "c2",
@@ -2667,7 +2702,7 @@ window.CAMPAIGN_DATA = {
       "name": "Nocturne 13",
       "parent": "straleon",
       "image": "media/art/153-nocturne-13-underground-nightclub.webp",
-      "desc": "Underground nightclub in the Straleon art library. Ghost calls the planned technomancer meeting place “Heartburn 17” in his recap; that nickname has not been treated as a confirmed venue name.<p><strong>Session 16, October 11, 2026:</strong> the party met Johnny Silver Hog, then faced Melthrax, the Unfather. Sir Tiny was ripped in half and GHOST-17X was killed. Asra defeated Melthrax, and 5p0r3 brought Lor back from the brink. The source recap spells the venue “Noturne 13”; its original wording is preserved in the journal.</p>",
+      "desc": "Underground nightclub in the Straleon art library. Ghost calls the planned technomancer meeting place “Heartburn 17” in his recap; that nickname has not been treated as a confirmed venue name.<p><strong>Session 16, October 11, 2026:</strong> the party met Johnny Silver Hog, then faced Melthrax, the Unfather. Sir Tiny was ripped in half and GHOST-17X was killed. Asra defeated Melthrax, and 5p0r3 brought Lor back from the brink. The source recap spells the venue “Noturne 13”; its original wording is preserved in the journal.</p><p><strong>Session 17:</strong> Johnny Silver Hog settled the party’s debt, treated Lor’s mark in his private quarters below the club, and unmasked as Fival.</p>",
       "gallery": [
         151,
         153,

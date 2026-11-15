@@ -1376,6 +1376,348 @@ window.CAMPAIGN_MEDIA = {
       "source": "10 Video/Veil Titan Chromatic Wyrm - perched [015].mp4",
       "src": "media/art/015-veil-titan-chromatic-wyrm-perched.mp4",
       "video": true
+    },
+    {
+      "id": "s17-01a",
+      "title": "Session 17 · Down Johnny’s private elevator",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 01A - Descending Beyond the Smoke and Bass.png",
+      "src": "media/art/s17-01a-down-johnnys-private-elevator.webp",
+      "video": false,
+      "caption": "The party and Johnny Silver Hog’s muscle descend below Nocturne 13, away from the club’s bass."
+    },
+    {
+      "id": "s17-01b",
+      "title": "Session 17 · Johnny Silver Hog’s private quarters",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 01B - Johnny's Private Quarters.png",
+      "src": "media/art/s17-01b-johnny-silver-hogs-private-quarters.webp",
+      "video": false,
+      "caption": "Study, data center, and laboratory in one: Johnny’s rooms beneath the club."
+    },
+    {
+      "id": "s17-02",
+      "title": "Session 17 · Lor’s Hollowed One mark",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 02 - Lor - The Necrotic Mark and Close-Up.png",
+      "src": "media/art/s17-02-lors-hollowed-one-mark.webp",
+      "video": false,
+      "caption": "The festering mark on Lor’s neck that the party came to have removed."
+    },
+    {
+      "id": "s17-03",
+      "title": "Session 17 · Johnny scans Lor’s mark",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 03 - Johnny Examines Lor - The Weave Drift Chair.png",
+      "src": "media/art/s17-03-johnny-scans-lors-mark.webp",
+      "video": false,
+      "caption": "Johnny examines the mark from his Weave drift chair."
+    },
+    {
+      "id": "s17-04",
+      "title": "Session 17 · The diagnosis: shadow in the synapses",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 04 - The Diagnosis - Shadow in the Synapses.png",
+      "src": "media/art/s17-04-the-diagnosis-shadow-in-the-synapses.webp",
+      "video": false,
+      "caption": "Johnny’s holographic scan of the mark’s reach into Lor’s mind."
+    },
+    {
+      "id": "s17-05",
+      "title": "Session 17 · Inside Lor’s mind: the glowing tree",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 05 - Lor's Mind - The Peaceful Grove.png",
+      "src": "media/art/s17-05-inside-lors-mind-the-glowing-tree.webp",
+      "video": false,
+      "caption": "The valley and the luminous tree revealed by the scan."
+    },
+    {
+      "id": "s17-06",
+      "title": "Session 17 · The rot beneath the tree",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 06 - The Rot Beneath the Beauty.png",
+      "src": "media/art/s17-06-the-rot-beneath-the-tree.webp",
+      "video": false,
+      "caption": "The corruption climbing from Lor’s old roots toward the trunk."
+    },
+    {
+      "id": "s17-07",
+      "title": "Session 17 · Five roots: four old, one new",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 07 - Five Roots - Four Old and One New.png",
+      "src": "media/art/s17-07-five-roots-four-old-one-new.webp",
+      "video": false,
+      "caption": "The memories and connections that make Lor who she is."
+    },
+    {
+      "id": "s17-09",
+      "title": "Session 17 · The Codex day room, faces scratched away",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 09 - The Original Codex Crew - Faces Scratched Away.png",
+      "src": "media/art/s17-09-the-codex-day-room-faces-scratched-away.webp",
+      "video": false,
+      "caption": "The drift opens on Lor with her former crew, every face but hers scratched out."
+    },
+    {
+      "id": "s17-09a",
+      "title": "Session 17 · Entering the Weave drift",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 09A - Entering the Drift - Five Neural Rigs.png",
+      "src": "media/art/s17-09a-entering-the-weave-drift.webp",
+      "video": false,
+      "caption": "The party goes under on Johnny’s neural rigs."
+    },
+    {
+      "id": "s17-10",
+      "title": "Session 17 · Memory 1: the Dusty Star (page 1)",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 10 - Memory 1 - The Dusty Star - Page 1.png",
+      "src": "media/art/s17-10-memory-1-the-dusty-star-page-1.webp",
+      "video": false,
+      "caption": "Memory comic, page 1."
+    },
+    {
+      "id": "s17-11",
+      "title": "Session 17 · Memory 1: the Dusty Star (page 2)",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 11 - Memory 1 - The Dusty Star - Page 2.png",
+      "src": "media/art/s17-11-memory-1-the-dusty-star-page-2.webp",
+      "video": false,
+      "caption": "Memory comic, page 2."
+    },
+    {
+      "id": "s17-12",
+      "title": "Session 17 · Memory 1: Yarrow’s glove becomes a shadow spider",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 12 - Memory 1 - Projection Revealed - Shadow Spider.png",
+      "src": "media/art/s17-12-memory-1-yarrows-glove-becomes-a-shadow-spider.webp",
+      "video": false,
+      "caption": "The glove Yarrow Salt never wore, revealed as a shadow spider webbing the names of Lor’s new family."
+    },
+    {
+      "id": "s17-12s",
+      "title": "Session 17 · Memory 1 restored: the new root",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / Root Outcome Alternatives/12S - Memory 1 - The Dusty Star - Root Saved.png",
+      "src": "media/art/s17-12s-memory-1-restored-the-new-root.webp",
+      "video": false,
+      "caption": "The youngest root, saved."
+    },
+    {
+      "id": "s17-13",
+      "title": "Session 17 · Memory 2: Grim’s statue on Kresh (page 1)",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 13 - Memory 2 - Grim the Hero on Kresh - Page 1.png",
+      "src": "media/art/s17-13-memory-2-grims-statue-on-kresh-page-1.webp",
+      "video": false,
+      "caption": "Memory comic, page 1."
+    },
+    {
+      "id": "s17-14",
+      "title": "Session 17 · Memory 2: Grim’s statue on Kresh (page 2)",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 14 - Memory 2 - Grim the Hero on Kresh - Page 2.png",
+      "src": "media/art/s17-14-memory-2-grims-statue-on-kresh-page-2.webp",
+      "video": false,
+      "caption": "Memory comic, page 2."
+    },
+    {
+      "id": "s17-15",
+      "title": "Session 17 · Memory 2: Daddy Demarko",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 15 - Memory 2 - Projection Revealed - Leather Champion.png",
+      "src": "media/art/s17-15-memory-2-daddy-demarko.webp",
+      "video": false,
+      "caption": "The projection behind the statue’s latex pants, beaten by Asra in a dance-off."
+    },
+    {
+      "id": "s17-15s",
+      "title": "Session 17 · Memory 2 restored: Grim’s root",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / Root Outcome Alternatives/15S - Memory 2 - Grim the Hero - Root Saved.png",
+      "src": "media/art/s17-15s-memory-2-restored-grims-root.webp",
+      "video": false,
+      "caption": "Grim’s root, saved."
+    },
+    {
+      "id": "s17-16",
+      "title": "Session 17 · Memory 3: Keira’s fish fortune on Akora (page 1)",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 16 - Memory 3 - Keira's Fish Fortune on Akora - Page 1.png",
+      "src": "media/art/s17-16-memory-3-keiras-fish-fortune-on-akora-page-1.webp",
+      "video": false,
+      "caption": "Memory comic, page 1."
+    },
+    {
+      "id": "s17-17",
+      "title": "Session 17 · Memory 3: Keira’s fish fortune on Akora (page 2)",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 17 - Memory 3 - Keira's Fish Fortune on Akora - Page 2.png",
+      "src": "media/art/s17-17-memory-3-keiras-fish-fortune-on-akora-page-2.webp",
+      "video": false,
+      "caption": "Memory comic, page 2."
+    },
+    {
+      "id": "s17-18",
+      "title": "Session 17 · Memory 3: the shadow carp",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 18 - Memory 3 - Projection Revealed - Shadow Carp.png",
+      "src": "media/art/s17-18-memory-3-the-shadow-carp.webp",
+      "video": false,
+      "caption": "The shadow carp hiding among the prize fish, trying to turn Keira into one more fish in the Maw."
+    },
+    {
+      "id": "s17-18s",
+      "title": "Session 17 · Memory 3 restored: Keira’s root",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / Root Outcome Alternatives/18S - Memory 3 - Keira's Fish Fortune - Root Saved.png",
+      "src": "media/art/s17-18s-memory-3-restored-keiras-root.webp",
+      "video": false,
+      "caption": "Keira’s root, saved."
+    },
+    {
+      "id": "s17-19",
+      "title": "Session 17 · Memory 4: breakfast with Cro aboard the Codex (page 1)",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 19 - Memory 4 - Cro's Breakfast Aboard the Codex - Page 1.png",
+      "src": "media/art/s17-19-memory-4-breakfast-with-cro-aboard-the-codex-page-1.webp",
+      "video": false,
+      "caption": "Memory comic, page 1."
+    },
+    {
+      "id": "s17-20",
+      "title": "Session 17 · Memory 4: breakfast with Cro aboard the Codex (page 2)",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 20 - Memory 4 - Cro's Breakfast Aboard the Codex - Page 2.png",
+      "src": "media/art/s17-20-memory-4-breakfast-with-cro-aboard-the-codex-page-2.webp",
+      "video": false,
+      "caption": "Memory comic, page 2."
+    },
+    {
+      "id": "s17-21",
+      "title": "Session 17 · Memory 4: the shadow Tosian Crawler",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 21 - Memory 4 - Projection Revealed - Shadow Scorpion.png",
+      "src": "media/art/s17-21-memory-4-the-shadow-tosian-crawler.webp",
+      "video": false,
+      "caption": "Cro’s monocle, revealed as a giant shadow Tosian Crawler with an eye at the end of its tail."
+    },
+    {
+      "id": "s17-21s",
+      "title": "Session 17 · Memory 4 restored: Cro’s root",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / Root Outcome Alternatives/21S - Memory 4 - Cro's Breakfast - Root Saved.png",
+      "src": "media/art/s17-21s-memory-4-restored-cros-root.webp",
+      "video": false,
+      "caption": "Cro’s root, saved."
+    },
+    {
+      "id": "s17-22",
+      "title": "Session 17 · Memory 5: Lor teaches Ellie to pilot (page 1)",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 22 - Memory 5 - Lor and Ellie - The Pilot Lesson - Page 1.png",
+      "src": "media/art/s17-22-memory-5-lor-teaches-ellie-to-pilot-page-1.webp",
+      "video": false,
+      "caption": "Memory comic, page 1."
+    },
+    {
+      "id": "s17-23",
+      "title": "Session 17 · Memory 5: Lor teaches Ellie to pilot (page 2)",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 23 - Memory 5 - Lor and Ellie - The Pilot Lesson - Page 2.png",
+      "src": "media/art/s17-23-memory-5-lor-teaches-ellie-to-pilot-page-2.webp",
+      "video": false,
+      "caption": "Memory comic, page 2."
+    },
+    {
+      "id": "s17-24",
+      "title": "Session 17 · Memory 5: the shadow bull",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 24 - Memory 5 - Projection Revealed - Shadow Bull.png",
+      "src": "media/art/s17-24-memory-5-the-shadow-bull.webp",
+      "video": false,
+      "caption": "Ellie’s septum ring, revealed as a shadow bull charging at Lor’s connection to her wife."
+    },
+    {
+      "id": "s17-24s",
+      "title": "Session 17 · Memory 5 restored: Ellie’s root",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / Root Outcome Alternatives/24S - Memory 5 - Lor and Ellie - Root Saved.png",
+      "src": "media/art/s17-24s-memory-5-restored-ellies-root.webp",
+      "video": false,
+      "caption": "Ellie’s root, saved."
+    },
+    {
+      "id": "s17-25",
+      "title": "Session 17 · Back from the drift: every memory saved",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 25 - Return from the Drift - All Four Core Memories Saved.png",
+      "src": "media/art/s17-25-back-from-the-drift-every-memory-saved.webp",
+      "video": false,
+      "caption": "All five roots restored."
+    },
+    {
+      "id": "s17-25a",
+      "title": "Session 17 · The grove after the drift",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 25A - The Grove After the Drift.png",
+      "src": "media/art/s17-25a-the-grove-after-the-drift.webp",
+      "video": false,
+      "caption": "Lor’s tree after the cleansing."
+    },
+    {
+      "id": "s17-26",
+      "title": "Session 17 · Tattoo design offered: infinity heart and “Always”",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 26 - Tattoo Choice 1 - Infinity Heart and Always.png",
+      "src": "media/art/s17-26-tattoo-design-offered-infinity-heart-and-always.webp",
+      "video": false,
+      "caption": "One of the three radiant designs offered to Lor."
+    },
+    {
+      "id": "s17-27",
+      "title": "Session 17 · Tattoo design offered: feather becoming birds",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 27 - Tattoo Choice 2 - Feather Becoming Birds.png",
+      "src": "media/art/s17-27-tattoo-design-offered-feather-becoming-birds.webp",
+      "video": false,
+      "caption": "One of the three radiant designs offered to Lor."
+    },
+    {
+      "id": "s17-28",
+      "title": "Session 17 · Tattoo design offered: “Live Laugh Love”",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 28 - Tattoo Choice 3 - Live Laugh Love.png",
+      "src": "media/art/s17-28-tattoo-design-offered-live-laugh-love.webp",
+      "video": false,
+      "caption": "One of the three radiant designs offered to Lor."
+    },
+    {
+      "id": "s17-29",
+      "title": "Session 17 · The cover-up: severing the tether",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 29 - The Cover-Up - Severing the Tether.png",
+      "src": "media/art/s17-29-the-cover-up-severing-the-tether.webp",
+      "video": false,
+      "caption": "Johnny’s radiant tattoo covers the mark and severs its connection."
+    },
+    {
+      "id": "s17-30",
+      "title": "Session 17 · Johnny Silver Hog unmasked: Fival",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 30 - Johnny Unmasked - Fival Revealed.png",
+      "src": "media/art/s17-30-johnny-silver-hog-unmasked-fival.webp",
+      "video": false,
+      "caption": "Behind the Hog Father: Fival, ten years older after his detour through the Maw."
+    },
+    {
+      "id": "s17-31",
+      "title": "Session 17 · Aurelia: Papa Emeritus’s island resort",
+      "category": "11 Session 17 · Meet the Codex Crew",
+      "source": "Session 17 - PNG Art / 31 - Aurelia - Papa Emeritus's Island Resort.png",
+      "src": "media/art/s17-31-aurelia-papa-emerituss-island-resort.webp",
+      "video": false,
+      "caption": "Fival’s lead on the first bounty target. Not yet visited."
     }
   ],
   "recordings": [
