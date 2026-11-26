@@ -1766,6 +1766,17 @@ window.CAMPAIGN_MEDIA = {
       "setting": "Nocturne 13 · Chromehymn"
     },
     {
+      "id": "s17",
+      "title": "Session 17 · Meet the Codex Crew",
+      "kind": "recap",
+      "session": 17,
+      "date": "November 8, 2026",
+      "src": "media/ghost/s17.mp3",
+      "original": "Session 17 - Ghost Recap.mp3",
+      "location": "straleon",
+      "setting": "Nocturne 13 · Johnny Silver Hog’s private quarters"
+    },
+    {
       "id": "aelyn",
       "title": "Aelyn, Aelyn, I need you…",
       "kind": "rant",
